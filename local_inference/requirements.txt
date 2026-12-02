@@ -1,0 +1,4 @@
+# Install into a separate target directory. The existing training venv supplies
+# PyTorch (CPU), Ultralytics, Pillow and NumPy.
+fastapi==0.165.0
+uvicorn==0.54.0

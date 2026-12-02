@@ -1,0 +1,741 @@
+{
+  "source": "https://api.openstreetmap.org/api/0.6/map?bbox=128.602,35.882,128.624,35.901",
+  "checkedAt": "2026-11-25T11:35:02.297Z",
+  "sidewalkSearchMetres": 15,
+  "ways": [
+    {
+      "id": 579624594,
+      "nodes": [
+        4631924178,
+        4631924182,
+        5124032461,
+        4641219048,
+        5104520884,
+        4631924183,
+        4641219050,
+        5102780795,
+        4631924184,
+        5647988327,
+        5104520896,
+        5104520886,
+        7966908236,
+        5647988326,
+        5104520889,
+        5647988325,
+        4631924187,
+        4641219059,
+        4641219060,
+        5101439244,
+        5635283404,
+        5101439224,
+        4641219000,
+        4631924188,
+        5635283405,
+        5091020042,
+        5635283393,
+        12650185244,
+        5088768396
+      ],
+      "tags": {
+        "highway": "service"
+      },
+      "sidewalks": [
+        {
+          "id": 524173472,
+          "metres": 0,
+          "sharedNodes": [
+            5101439224
+          ],
+          "crosses": true,
+          "layer": null
+        },
+        {
+          "id": 524173473,
+          "metres": 0,
+          "sharedNodes": [
+            5101439244
+          ],
+          "crosses": true,
+          "layer": null
+        },
+        {
+          "id": 854292654,
+          "metres": 0,
+          "sharedNodes": [
+            7966908236
+          ],
+          "crosses": true,
+          "layer": null
+        },
+        {
+          "id": 854292652,
+          "metres": 0.7,
+          "sharedNodes": [],
+          "crosses": false,
+          "layer": null
+        },
+        {
+          "id": 854297667,
+          "metres": 1.1,
+          "sharedNodes": [],
+          "crosses": false,
+          "layer": null
+        },
+        {
+          "id": 854290040,
+          "metres": 1.3,
+          "sharedNodes": [],
+          "crosses": false,
+          "layer": null
+        },
+        {
+          "id": 854288567,
+          "metres": 2.2,
+          "sharedNodes": [],
+          "crosses": false,
+          "layer": null
+        },
+        {
+          "id": 1365313555,
+          "metres": 4.3,
+          "sharedNodes": [],
+          "crosses": false,
+          "layer": null
+        },
+        {
+          "id": 846904761,
+          "metres": 7.1,
+          "sharedNodes": [],
+          "crosses": false,
+          "layer": "-1"
+        },
+        {
+          "id": 846912388,
+          "metres": 7.3,
+          "sharedNodes": [],
+          "crosses": false,
+          "layer": null
+        },
+        {
+          "id": 577759106,
+          "metres": 8.1,
+          "sharedNodes": [],
+          "crosses": false,
+          "layer": null
+        },
+        {
+          "id": 590206197,
+          "metres": 10.6,
+          "sharedNodes": [],
+          "crosses": false,
+          "layer": null
+        },
+        {
+          "id": 524335857,
+          "metres": 12.2,
+          "sharedNodes": [],
+          "crosses": false,
+          "layer": null
+        },
+        {
+          "id": 524335859,
+          "metres": 13.7,
+          "sharedNodes": [],
+          "crosses": false,
+          "layer": null
+        },
+        {
+          "id": 527002423,
+          "metres": 13.9,
+          "sharedNodes": [],
+          "crosses": false,
+          "layer": null
+        }
+      ],
+      "nonlinkedStructuralCrossings": [],
+      "flaggedNodes": [
+        {
+          "id": 5635283393,
+          "tags": {
+            "barrier": "toll_booth",
+            "name": "경북대학교 정문 요금소",
+            "payment:cash": "yes",
+            "payment:credit_cards": "yes",
+            "payment:debit_cards": "yes"
+          }
+        }
+      ]
+    },
+    {
+      "id": 522490562,
+      "nodes": [
+        4631924245,
+        8018704520,
+        5537488447,
+        4631924246,
+        5647988330,
+        4631924247,
+        5647912223,
+        7967059626,
+        4631924241,
+        5647988329,
+        5537488445,
+        5091023259,
+        5608591572,
+        5647988328,
+        5537488446,
+        4631924214,
+        4631924213,
+        7966922418,
+        5104520893,
+        5102780794,
+        5088768399,
+        4631924184
+      ],
+      "tags": {
+        "highway": "service"
+      },
+      "sidewalks": [
+        {
+          "id": 854291419,
+          "metres": 0,
+          "sharedNodes": [
+            7966922418
+          ],
+          "crosses": true,
+          "layer": null
+        },
+        {
+          "id": 860378302,
+          "metres": 0,
+          "sharedNodes": [
+            8018704520
+          ],
+          "crosses": true,
+          "layer": null
+        },
+        {
+          "id": 854288567,
+          "metres": 1,
+          "sharedNodes": [],
+          "crosses": false,
+          "layer": null
+        },
+        {
+          "id": 854292652,
+          "metres": 1.1,
+          "sharedNodes": [],
+          "crosses": false,
+          "layer": null
+        },
+        {
+          "id": 854292651,
+          "metres": 1.3,
+          "sharedNodes": [],
+          "crosses": false,
+          "layer": null
+        },
+        {
+          "id": 854297667,
+          "metres": 1.3,
+          "sharedNodes": [],
+          "crosses": false,
+          "layer": null
+        },
+        {
+          "id": 854297668,
+          "metres": 1.4,
+          "sharedNodes": [],
+          "crosses": false,
+          "layer": null
+        },
+        {
+          "id": 590206215,
+          "metres": 5.8,
+          "sharedNodes": [],
+          "crosses": false,
+          "layer": null
+        },
+        {
+          "id": 590206216,
+          "metres": 5.8,
+          "sharedNodes": [],
+          "crosses": false,
+          "layer": null
+        },
+        {
+          "id": 590206218,
+          "metres": 5.8,
+          "sharedNodes": [],
+          "crosses": false,
+          "layer": null
+        },
+        {
+          "id": 590206209,
+          "metres": 7.7,
+          "sharedNodes": [],
+          "crosses": false,
+          "layer": null
+        },
+        {
+          "id": 671973213,
+          "metres": 7.7,
+          "sharedNodes": [],
+          "crosses": false,
+          "layer": null
+        },
+        {
+          "id": 854291420,
+          "metres": 7.7,
+          "sharedNodes": [],
+          "crosses": false,
+          "layer": "1"
+        },
+        {
+          "id": 524335857,
+          "metres": 7.8,
+          "sharedNodes": [],
+          "crosses": false,
+          "layer": null
+        },
+        {
+          "id": 577759107,
+          "metres": 8.1,
+          "sharedNodes": [],
+          "crosses": false,
+          "layer": null
+        },
+        {
+          "id": 854297669,
+          "metres": 8.1,
+          "sharedNodes": [],
+          "crosses": false,
+          "layer": null
+        },
+        {
+          "id": 854310236,
+          "metres": 11,
+          "sharedNodes": [],
+          "crosses": false,
+          "layer": null
+        },
+        {
+          "id": 524335859,
+          "metres": 12.3,
+          "sharedNodes": [],
+          "crosses": false,
+          "layer": null
+        }
+      ],
+      "nonlinkedStructuralCrossings": [],
+      "flaggedNodes": [
+        {
+          "id": 5608591572,
+          "tags": {
+            "crossing": "marked",
+            "crossing:markings": "zebra",
+            "highway": "crossing"
+          }
+        }
+      ]
+    },
+    {
+      "id": 522791136,
+      "nodes": [
+        4631924241,
+        8961976641,
+        5088770359,
+        5586130589,
+        4631924244
+      ],
+      "tags": {
+        "highway": "service"
+      },
+      "sidewalks": [
+        {
+          "id": 587101552,
+          "metres": 0,
+          "sharedNodes": [
+            5088770359
+          ],
+          "crosses": true,
+          "layer": null
+        },
+        {
+          "id": 854288567,
+          "metres": 2.1,
+          "sharedNodes": [],
+          "crosses": false,
+          "layer": null
+        },
+        {
+          "id": 860378305,
+          "metres": 3.1,
+          "sharedNodes": [],
+          "crosses": false,
+          "layer": null
+        }
+      ],
+      "nonlinkedStructuralCrossings": [],
+      "flaggedNodes": []
+    }
+  ],
+  "nodes": [
+    {
+      "id": 4631924178,
+      "lat": 35.8894839,
+      "lng": 128.6095297
+    },
+    {
+      "id": 4631924182,
+      "lat": 35.88885,
+      "lng": 128.6093746
+    },
+    {
+      "id": 5124032461,
+      "lat": 35.8887312,
+      "lng": 128.610478
+    },
+    {
+      "id": 4641219048,
+      "lat": 35.8887269,
+      "lng": 128.6105058
+    },
+    {
+      "id": 5104520884,
+      "lat": 35.8886139,
+      "lng": 128.6114703
+    },
+    {
+      "id": 4631924183,
+      "lat": 35.8885961,
+      "lng": 128.6116378
+    },
+    {
+      "id": 4641219050,
+      "lat": 35.8885905,
+      "lng": 128.6116477
+    },
+    {
+      "id": 5102780795,
+      "lat": 35.8883945,
+      "lng": 128.6119533
+    },
+    {
+      "id": 4631924184,
+      "lat": 35.8879757,
+      "lng": 128.6126622
+    },
+    {
+      "id": 5647988327,
+      "lat": 35.8875355,
+      "lng": 128.6133886,
+      "tags": {
+        "traffic_calming": "hump"
+      }
+    },
+    {
+      "id": 5104520896,
+      "lat": 35.8874658,
+      "lng": 128.6134958
+    },
+    {
+      "id": 5104520886,
+      "lat": 35.8873274,
+      "lng": 128.6137177
+    },
+    {
+      "id": 7966908236,
+      "lat": 35.8873192,
+      "lng": 128.6137305
+    },
+    {
+      "id": 5647988326,
+      "lat": 35.8871511,
+      "lng": 128.6139923
+    },
+    {
+      "id": 5104520889,
+      "lat": 35.8870587,
+      "lng": 128.6140801
+    },
+    {
+      "id": 5647988325,
+      "lat": 35.8869393,
+      "lng": 128.6141297,
+      "tags": {
+        "traffic_calming": "hump"
+      }
+    },
+    {
+      "id": 4631924187,
+      "lat": 35.8866267,
+      "lng": 128.6142558,
+      "tags": {
+        "traffic_calming": "hump"
+      }
+    },
+    {
+      "id": 4641219059,
+      "lat": 35.8865316,
+      "lng": 128.6142802
+    },
+    {
+      "id": 4641219060,
+      "lat": 35.8864373,
+      "lng": 128.6142944
+    },
+    {
+      "id": 5101439244,
+      "lat": 35.886305,
+      "lng": 128.6142956
+    },
+    {
+      "id": 5635283404,
+      "lat": 35.8860752,
+      "lng": 128.614285
+    },
+    {
+      "id": 5101439224,
+      "lat": 35.8858432,
+      "lng": 128.6142647
+    },
+    {
+      "id": 4641219000,
+      "lat": 35.8858022,
+      "lng": 128.6142643
+    },
+    {
+      "id": 4631924188,
+      "lat": 35.8857233,
+      "lng": 128.6142621
+    },
+    {
+      "id": 5635283405,
+      "lat": 35.8857034,
+      "lng": 128.6143206
+    },
+    {
+      "id": 5091020042,
+      "lat": 35.8856724,
+      "lng": 128.614368
+    },
+    {
+      "id": 5635283393,
+      "lat": 35.8855559,
+      "lng": 128.6144658,
+      "tags": {
+        "barrier": "toll_booth",
+        "name": "경북대학교 정문 요금소",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes"
+      }
+    },
+    {
+      "id": 12650185244,
+      "lat": 35.885284,
+      "lng": 128.6146205,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 5088768396,
+      "lat": 35.885127,
+      "lng": 128.6147098,
+      "tags": {
+        "junction": "yes"
+      }
+    },
+    {
+      "id": 4631924245,
+      "lat": 35.8902793,
+      "lng": 128.6098084
+    },
+    {
+      "id": 8018704520,
+      "lat": 35.8902481,
+      "lng": 128.6098161,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 5537488447,
+      "lat": 35.8901001,
+      "lng": 128.6098527
+    },
+    {
+      "id": 4631924246,
+      "lat": 35.8899128,
+      "lng": 128.6101175
+    },
+    {
+      "id": 5647988330,
+      "lat": 35.8898662,
+      "lng": 128.6102833
+    },
+    {
+      "id": 4631924247,
+      "lat": 35.8898454,
+      "lng": 128.6104808
+    },
+    {
+      "id": 5647912223,
+      "lat": 35.889801,
+      "lng": 128.6109723
+    },
+    {
+      "id": 7967059626,
+      "lat": 35.8898108,
+      "lng": 128.6113723,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 4631924241,
+      "lat": 35.8898252,
+      "lng": 128.6119629
+    },
+    {
+      "id": 5647988329,
+      "lat": 35.8896418,
+      "lng": 128.6121165,
+      "tags": {
+        "traffic_calming": "hump"
+      }
+    },
+    {
+      "id": 5537488445,
+      "lat": 35.8895558,
+      "lng": 128.6121886
+    },
+    {
+      "id": 5091023259,
+      "lat": 35.8893561,
+      "lng": 128.6122572
+    },
+    {
+      "id": 5608591572,
+      "lat": 35.8892019,
+      "lng": 128.6122903,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "zebra",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 5647988328,
+      "lat": 35.889169,
+      "lng": 128.6122962,
+      "tags": {
+        "traffic_calming": "hump"
+      }
+    },
+    {
+      "id": 5537488446,
+      "lat": 35.8891312,
+      "lng": 128.6123029
+    },
+    {
+      "id": 4631924214,
+      "lat": 35.8889734,
+      "lng": 128.6123742
+    },
+    {
+      "id": 4631924213,
+      "lat": 35.8889154,
+      "lng": 128.612412
+    },
+    {
+      "id": 7966922418,
+      "lat": 35.8889028,
+      "lng": 128.612418
+    },
+    {
+      "id": 5104520893,
+      "lat": 35.8886761,
+      "lng": 128.6125252
+    },
+    {
+      "id": 5102780794,
+      "lat": 35.888488,
+      "lng": 128.6125553
+    },
+    {
+      "id": 5088768399,
+      "lat": 35.888185,
+      "lng": 128.6126037
+    },
+    {
+      "id": 8961976641,
+      "lat": 35.8902223,
+      "lng": 128.6122871
+    },
+    {
+      "id": 5088770359,
+      "lat": 35.8906194,
+      "lng": 128.6126112
+    },
+    {
+      "id": 5586130589,
+      "lat": 35.8906104,
+      "lng": 128.6129057
+    },
+    {
+      "id": 4631924244,
+      "lat": 35.8906057,
+      "lng": 128.6130607
+    }
+  ],
+  "joints": [
+    {
+      "from": 469844633,
+      "to": 579624594,
+      "nodes": [
+        4641219060
+      ]
+    },
+    {
+      "from": 579624594,
+      "to": 522490562,
+      "nodes": [
+        4631924184
+      ]
+    },
+    {
+      "from": 522490562,
+      "to": 522791136,
+      "nodes": [
+        4631924241
+      ]
+    },
+    {
+      "from": 522791136,
+      "to": 587101552,
+      "nodes": [
+        5088770359
+      ]
+    }
+  ],
+  "separateGap": [
+    {
+      "id": 854292654,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway"
+      }
+    },
+    {
+      "id": 854291420,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "layer": "1"
+      }
+    }
+  ]
+}

@@ -1,0 +1,3348 @@
+{
+  "source": "https://api.openstreetmap.org/api/0.6/map?bbox=128.602,35.882,128.624,35.901",
+  "checkedAt": "2026-11-25T14:41:22.340Z",
+  "criteria": {
+    "radiusMetres": 8,
+    "continuationMetres": 1
+  },
+  "areas": [
+    {
+      "id": 1116050523,
+      "tags": {
+        "area": "yes",
+        "highway": "pedestrian"
+      },
+      "closed": true,
+      "boundaryNodes": 20,
+      "relations": [],
+      "connections": [
+        {
+          "wayId": 1116050519,
+          "sharedNodes": [
+            10207784592
+          ],
+          "interiorNodes": [],
+          "tags": {
+            "highway": "footway"
+          },
+          "inSnapshot": true
+        },
+        {
+          "wayId": 1116050524,
+          "sharedNodes": [
+            10207784593
+          ],
+          "interiorNodes": [],
+          "tags": {
+            "highway": "footway"
+          },
+          "inSnapshot": true
+        }
+      ],
+      "relationsChecked": true
+    },
+    {
+      "id": 1116050527,
+      "tags": {
+        "area": "yes",
+        "highway": "pedestrian"
+      },
+      "closed": true,
+      "boundaryNodes": 29,
+      "relations": [],
+      "connections": [
+        {
+          "wayId": 1116050522,
+          "sharedNodes": [
+            12609216074,
+            12609216073
+          ],
+          "interiorNodes": [],
+          "tags": {
+            "highway": "footway"
+          },
+          "inSnapshot": false,
+          "nodes": [
+            10207784570,
+            10207784571,
+            10207784572,
+            10207784573,
+            10207784574,
+            10207784575,
+            10207784576,
+            10207784577,
+            10207784578,
+            12609216074,
+            12609216073,
+            9173601370
+          ],
+          "adjacentWays": [
+            {
+              "nodeId": 10207784570,
+              "ways": [
+                {
+                  "id": 1116050520,
+                  "tags": {
+                    "highway": "footway"
+                  }
+                }
+              ]
+            },
+            {
+              "nodeId": 10207784571,
+              "ways": []
+            },
+            {
+              "nodeId": 10207784572,
+              "ways": []
+            },
+            {
+              "nodeId": 10207784573,
+              "ways": []
+            },
+            {
+              "nodeId": 10207784574,
+              "ways": []
+            },
+            {
+              "nodeId": 10207784575,
+              "ways": []
+            },
+            {
+              "nodeId": 10207784576,
+              "ways": [
+                {
+                  "id": 1361902811,
+                  "tags": {
+                    "highway": "footway"
+                  }
+                }
+              ]
+            },
+            {
+              "nodeId": 10207784577,
+              "ways": []
+            },
+            {
+              "nodeId": 10207784578,
+              "ways": []
+            },
+            {
+              "nodeId": 12609216074,
+              "ways": [
+                {
+                  "id": 1116050517,
+                  "tags": {}
+                },
+                {
+                  "id": 1116050527,
+                  "tags": {
+                    "area": "yes",
+                    "highway": "pedestrian"
+                  }
+                }
+              ]
+            },
+            {
+              "nodeId": 12609216073,
+              "ways": [
+                {
+                  "id": 1116050527,
+                  "tags": {
+                    "area": "yes",
+                    "highway": "pedestrian"
+                  }
+                }
+              ]
+            },
+            {
+              "nodeId": 9173601370,
+              "ways": [
+                {
+                  "id": 35971628,
+                  "tags": {
+                    "highway": "residential"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wayId": 1361902810,
+          "sharedNodes": [
+            10207784652
+          ],
+          "interiorNodes": [],
+          "tags": {
+            "highway": "footway"
+          },
+          "inSnapshot": true
+        }
+      ],
+      "relationsChecked": true
+    }
+  ],
+  "crossings": [
+    {
+      "id": 1361435359,
+      "kind": "area",
+      "tags": {
+        "footway": "crossing",
+        "highway": "footway"
+      },
+      "areas": [
+        {
+          "id": 1116050523,
+          "nodeId": 10207784591
+        }
+      ],
+      "ends": [
+        {
+          "nodeId": 12603880544,
+          "tags": {},
+          "contacts": [
+            {
+              "id": 1361435358,
+              "tags": {
+                "footway": "sidewalk",
+                "highway": "footway"
+              },
+              "inSnapshot": true
+            }
+          ],
+          "nearestAuditedSidewalkEnd": null
+        },
+        {
+          "nodeId": 10207784591,
+          "tags": {},
+          "contacts": [
+            {
+              "id": 1116050523,
+              "tags": {
+                "area": "yes",
+                "highway": "pedestrian"
+              },
+              "inSnapshot": true
+            }
+          ],
+          "nearestAuditedSidewalkEnd": null
+        }
+      ],
+      "interior": [
+        {
+          "nodeId": 12609216362,
+          "tags": {
+            "highway": "crossing"
+          },
+          "contacts": [
+            {
+              "id": 1361902854,
+              "tags": {
+                "highway": "service"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1361902785,
+      "kind": "area",
+      "tags": {
+        "footway": "crossing",
+        "highway": "footway"
+      },
+      "areas": [
+        {
+          "id": 1116050527,
+          "nodeId": 12609216001
+        }
+      ],
+      "ends": [
+        {
+          "nodeId": 12609216001,
+          "tags": {},
+          "contacts": [
+            {
+              "id": 1116050527,
+              "tags": {
+                "area": "yes",
+                "highway": "pedestrian"
+              },
+              "inSnapshot": true
+            }
+          ],
+          "nearestAuditedSidewalkEnd": null
+        },
+        {
+          "nodeId": 12609216002,
+          "tags": {},
+          "contacts": [
+            {
+              "id": 1361902786,
+              "tags": {
+                "footway": "sidewalk",
+                "highway": "footway"
+              },
+              "inSnapshot": true
+            },
+            {
+              "id": 1361902801,
+              "tags": {
+                "footway": "sidewalk",
+                "highway": "footway"
+              },
+              "inSnapshot": true
+            }
+          ],
+          "nearestAuditedSidewalkEnd": null
+        }
+      ],
+      "interior": [
+        {
+          "nodeId": 12609216003,
+          "tags": {
+            "highway": "crossing"
+          },
+          "contacts": [
+            {
+              "id": 35971630,
+              "tags": {
+                "highway": "residential"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1361902804,
+      "kind": "area",
+      "tags": {
+        "footway": "crossing",
+        "highway": "footway"
+      },
+      "areas": [
+        {
+          "id": 1116050523,
+          "nodeId": 12609216064
+        }
+      ],
+      "ends": [
+        {
+          "nodeId": 12609216064,
+          "tags": {},
+          "contacts": [
+            {
+              "id": 1116050523,
+              "tags": {
+                "area": "yes",
+                "highway": "pedestrian"
+              },
+              "inSnapshot": true
+            }
+          ],
+          "nearestAuditedSidewalkEnd": null
+        },
+        {
+          "nodeId": 12609216065,
+          "tags": {},
+          "contacts": [
+            {
+              "id": 1361902803,
+              "tags": {
+                "footway": "sidewalk",
+                "highway": "footway"
+              },
+              "inSnapshot": true
+            }
+          ],
+          "nearestAuditedSidewalkEnd": null
+        }
+      ],
+      "interior": [
+        {
+          "nodeId": 12609216067,
+          "tags": {},
+          "contacts": [
+            {
+              "id": 1361902805,
+              "tags": {
+                "footway": "sidewalk",
+                "highway": "footway"
+              }
+            }
+          ]
+        },
+        {
+          "nodeId": 12609216066,
+          "tags": {
+            "highway": "crossing"
+          },
+          "contacts": [
+            {
+              "id": 35971630,
+              "tags": {
+                "highway": "residential"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1361902806,
+      "kind": "area",
+      "tags": {
+        "footway": "crossing",
+        "highway": "footway"
+      },
+      "areas": [
+        {
+          "id": 1116050527,
+          "nodeId": 12609216069
+        }
+      ],
+      "ends": [
+        {
+          "nodeId": 12609216068,
+          "tags": {},
+          "contacts": [
+            {
+              "id": 1361902805,
+              "tags": {
+                "footway": "sidewalk",
+                "highway": "footway"
+              },
+              "inSnapshot": true
+            }
+          ],
+          "nearestAuditedSidewalkEnd": null
+        },
+        {
+          "nodeId": 12609216069,
+          "tags": {},
+          "contacts": [
+            {
+              "id": 1116050527,
+              "tags": {
+                "area": "yes",
+                "highway": "pedestrian"
+              },
+              "inSnapshot": true
+            }
+          ],
+          "nearestAuditedSidewalkEnd": null
+        }
+      ],
+      "interior": [
+        {
+          "nodeId": 12609216070,
+          "tags": {},
+          "contacts": [
+            {
+              "id": 1116050520,
+              "tags": {
+                "highway": "footway"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1364756862,
+      "kind": "area",
+      "tags": {
+        "footway": "crossing",
+        "highway": "footway"
+      },
+      "areas": [
+        {
+          "id": 1116050523,
+          "nodeId": 12638640129
+        }
+      ],
+      "ends": [
+        {
+          "nodeId": 12638640129,
+          "tags": {},
+          "contacts": [
+            {
+              "id": 1116050523,
+              "tags": {
+                "area": "yes",
+                "highway": "pedestrian"
+              },
+              "inSnapshot": true
+            }
+          ],
+          "nearestAuditedSidewalkEnd": null
+        },
+        {
+          "nodeId": 12638640130,
+          "tags": {},
+          "contacts": [
+            {
+              "id": 1364756864,
+              "tags": {
+                "footway": "sidewalk",
+                "highway": "footway"
+              },
+              "inSnapshot": true
+            }
+          ],
+          "nearestAuditedSidewalkEnd": null
+        }
+      ],
+      "interior": [
+        {
+          "nodeId": 12638640131,
+          "tags": {
+            "highway": "crossing"
+          },
+          "contacts": [
+            {
+              "id": 1365313464,
+              "tags": {
+                "highway": "secondary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1366007748,
+      "kind": "dangling",
+      "tags": {
+        "footway": "crossing",
+        "highway": "footway"
+      },
+      "areas": [],
+      "ends": [
+        {
+          "nodeId": 5635283394,
+          "tags": {},
+          "contacts": [
+            {
+              "id": 469844631,
+              "tags": {
+                "highway": "footway"
+              },
+              "inSnapshot": true
+            }
+          ],
+          "nearestAuditedSidewalkEnd": null
+        },
+        {
+          "nodeId": 12650185243,
+          "tags": {},
+          "contacts": [],
+          "nearestAuditedSidewalkEnd": null
+        }
+      ],
+      "interior": [
+        {
+          "nodeId": 12650185244,
+          "tags": {
+            "highway": "crossing"
+          },
+          "contacts": [
+            {
+              "id": 579624594,
+              "tags": {
+                "highway": "service"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1366007749,
+      "kind": "dangling",
+      "tags": {
+        "footway": "crossing",
+        "highway": "footway"
+      },
+      "areas": [],
+      "ends": [
+        {
+          "nodeId": 12650185245,
+          "tags": {},
+          "contacts": [
+            {
+              "id": 1365313555,
+              "tags": {
+                "footway": "sidewalk",
+                "highway": "footway"
+              },
+              "inSnapshot": true
+            }
+          ],
+          "nearestAuditedSidewalkEnd": null
+        },
+        {
+          "nodeId": 12650185246,
+          "tags": {},
+          "contacts": [],
+          "nearestAuditedSidewalkEnd": null
+        }
+      ],
+      "interior": [
+        {
+          "nodeId": 12650185247,
+          "tags": {
+            "highway": "crossing"
+          },
+          "contacts": [
+            {
+              "id": 37399129,
+              "tags": {
+                "highway": "secondary"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "id": "side-524335920-5102781108",
+      "type": "C",
+      "wayIds": [
+        524335920,
+        854291420
+      ],
+      "nodeIds": [
+        5102781108,
+        7966922429,
+        7966922430
+      ],
+      "distanceMetres": 1.139,
+      "reason": "층위 태그가 다르거나, 번호가 있는 층의 교량·지하 구조 또는 중간 선분에 닿습니다. 이 간격을 같은 층의 보도 접속으로 볼 근거가 없습니다.",
+      "records": [
+        {
+          "id": 524335920,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 854291420,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "layer": "1"
+          }
+        },
+        {
+          "id": 5102781108,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7966922429,
+          "kind": "node",
+          "tags": {
+            "highway": "crossing"
+          }
+        },
+        {
+          "id": 7966922430,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-576243978-5608591566",
+      "type": "C",
+      "wayIds": [
+        576243978,
+        845405470
+      ],
+      "nodeIds": [
+        5608591566,
+        7887430395,
+        7887430396
+      ],
+      "distanceMetres": 4.64,
+      "reason": "층위 태그가 다르거나, 번호가 있는 층의 교량·지하 구조 또는 중간 선분에 닿습니다. 이 간격을 같은 층의 보도 접속으로 볼 근거가 없습니다.",
+      "records": [
+        {
+          "id": 576243978,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 845405470,
+          "kind": "way",
+          "tags": {
+            "bridge": "yes",
+            "footway": "sidewalk",
+            "highway": "footway",
+            "layer": "1"
+          }
+        },
+        {
+          "id": 5608591566,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7887430395,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7887430396,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-577759110-5537917665",
+      "type": "C",
+      "wayIds": [
+        577759110,
+        846912082
+      ],
+      "nodeIds": [
+        5537917665,
+        7902831594,
+        7902831595
+      ],
+      "distanceMetres": 5.548,
+      "reason": "층위 태그가 다르거나, 번호가 있는 층의 교량·지하 구조 또는 중간 선분에 닿습니다. 이 간격을 같은 층의 보도 접속으로 볼 근거가 없습니다.",
+      "records": [
+        {
+          "id": 577759110,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 846912082,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "layer": "-1"
+          }
+        },
+        {
+          "id": 5537917665,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7902831594,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7902831595,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-846912500-7902798232",
+      "type": "C",
+      "wayIds": [
+        846912500,
+        846904761
+      ],
+      "nodeIds": [
+        7902798232,
+        7902723673,
+        7902723677
+      ],
+      "distanceMetres": 4.156,
+      "reason": "층위 태그가 다르거나, 번호가 있는 층의 교량·지하 구조 또는 중간 선분에 닿습니다. 이 간격을 같은 층의 보도 접속으로 볼 근거가 없습니다.",
+      "records": [
+        {
+          "id": 846912500,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 846904761,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "layer": "-1"
+          }
+        },
+        {
+          "id": 7902798232,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7902723673,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7902723677,
+          "kind": "node",
+          "tags": {
+            "highway": "crossing"
+          }
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-854292653-7966908229",
+      "type": "C",
+      "wayIds": [
+        854292653,
+        854291420
+      ],
+      "nodeIds": [
+        7966908229,
+        7966922426,
+        7966922427
+      ],
+      "distanceMetres": 2.948,
+      "reason": "층위 태그가 다르거나, 번호가 있는 층의 교량·지하 구조 또는 중간 선분에 닿습니다. 이 간격을 같은 층의 보도 접속으로 볼 근거가 없습니다.",
+      "records": [
+        {
+          "id": 854292653,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 854291420,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "layer": "1"
+          }
+        },
+        {
+          "id": 7966908229,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7966922426,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7966922427,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [
+        {
+          "id": 577759105,
+          "reason": "carriageway",
+          "tags": {
+            "highway": "service"
+          }
+        }
+      ],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-524161870-5101342267",
+      "type": "D",
+      "wayIds": [
+        524161870,
+        860378814
+      ],
+      "nodeIds": [
+        5101342267,
+        8018738393,
+        7660329724
+      ],
+      "distanceMetres": 3.016,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 524161870,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 860378814,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 5101342267,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 8018738393,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7660329724,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-524166584-5101376648",
+      "type": "D",
+      "wayIds": [
+        524166584,
+        860379483
+      ],
+      "nodeIds": [
+        5101376648,
+        8018744501,
+        8018744492
+      ],
+      "distanceMetres": 4.832,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 524166584,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 860379483,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 5101376648,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 8018744501,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 8018744492,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-524166584-5088857962",
+      "type": "D",
+      "wayIds": [
+        524166584,
+        860379485
+      ],
+      "nodeIds": [
+        5088857962,
+        8018744507,
+        8018744508
+      ],
+      "distanceMetres": 3.664,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 524166584,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 860379485,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 5088857962,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 8018744507,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 8018744508,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-524172312-5101432037",
+      "type": "D",
+      "wayIds": [
+        524172312,
+        854292654
+      ],
+      "nodeIds": [
+        5101432037,
+        7966908241,
+        7966908252
+      ],
+      "distanceMetres": 1.152,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 524172312,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 854292654,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 5101432037,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7966908241,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7966908252,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-524172314-5101432041",
+      "type": "D",
+      "wayIds": [
+        524172314,
+        854292654
+      ],
+      "nodeIds": [
+        5101432041,
+        7966908244,
+        7966908245
+      ],
+      "distanceMetres": 1.281,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 524172314,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 854292654,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 5101432041,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7966908244,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7966908245,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-524175586-5101448655",
+      "type": "D",
+      "wayIds": [
+        524175586,
+        854298365
+      ],
+      "nodeIds": [
+        5101448655,
+        7966972311,
+        7966972309
+      ],
+      "distanceMetres": 1.892,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 524175586,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 854298365,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 5101448655,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7966972311,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7966972309,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-524335856-5124032453",
+      "type": "D",
+      "wayIds": [
+        524335856,
+        527002423
+      ],
+      "nodeIds": [
+        5124032453,
+        5124032451,
+        5124032458
+      ],
+      "distanceMetres": 6.322,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 524335856,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 527002423,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 5124032453,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 5124032451,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 5124032458,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-524335899-5102781023",
+      "type": "D",
+      "wayIds": [
+        524335899,
+        524335920
+      ],
+      "nodeIds": [
+        5102781023,
+        5102781107,
+        5102781108
+      ],
+      "distanceMetres": 5.561,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 524335899,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 524335920,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 5102781023,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 5102781107,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 5102781108,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-524335917-5102781088",
+      "type": "D",
+      "wayIds": [
+        524335917,
+        860378303
+      ],
+      "nodeIds": [
+        5102781088,
+        8018704523,
+        8018704524
+      ],
+      "distanceMetres": 3.341,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 524335917,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 860378303,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 5102781088,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 8018704523,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 8018704524,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-524335920-5102781107",
+      "type": "D",
+      "wayIds": [
+        524335920,
+        524335899
+      ],
+      "nodeIds": [
+        5102781107,
+        5102781023,
+        5102781024
+      ],
+      "distanceMetres": 5.339,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 524335920,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 524335899,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 5102781107,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 5102781023,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 5102781024,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-524800914-5106533884",
+      "type": "D",
+      "wayIds": [
+        524800914,
+        524335918
+      ],
+      "nodeIds": [
+        5106533884,
+        5102781103,
+        5102781104
+      ],
+      "distanceMetres": 4.739,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 524800914,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 524335918,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 5106533884,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 5102781103,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 5102781104,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-524800914-5106533882",
+      "type": "D",
+      "wayIds": [
+        524800914,
+        854300198
+      ],
+      "nodeIds": [
+        5106533882,
+        7966948673,
+        7966948674
+      ],
+      "distanceMetres": 1.469,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 524800914,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 854300198,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 5106533882,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7966948673,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7966948674,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-526418990-5101448652",
+      "type": "D",
+      "wayIds": [
+        526418990,
+        846912204
+      ],
+      "nodeIds": [
+        5101448652,
+        7902831607,
+        7902831606
+      ],
+      "distanceMetres": 5.406,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 526418990,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 846912204,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 5101448652,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7902831607,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7902831606,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-544001630-5258665413",
+      "type": "D",
+      "wayIds": [
+        544001630,
+        854310236
+      ],
+      "nodeIds": [
+        5258665413,
+        7967024632,
+        7967024637
+      ],
+      "distanceMetres": 3.278,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 544001630,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 854310236,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 5258665413,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7967024632,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7967024637,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-544001634-5258666422",
+      "type": "D",
+      "wayIds": [
+        544001634,
+        854310236
+      ],
+      "nodeIds": [
+        5258666422,
+        7967024638,
+        7967024634
+      ],
+      "distanceMetres": 3.868,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 544001634,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 854310236,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 5258666422,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7967024638,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7967024634,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-576243982-5101448649",
+      "type": "D",
+      "wayIds": [
+        576243982,
+        846912500
+      ],
+      "nodeIds": [
+        5101448649,
+        4687923607,
+        7902798233
+      ],
+      "distanceMetres": 3.916,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 576243982,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 846912500,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 5101448649,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 4687923607,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7902798233,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-576266227-5527494859",
+      "type": "D",
+      "wayIds": [
+        576266227,
+        1104590473
+      ],
+      "nodeIds": [
+        5527494859,
+        4641219028,
+        5102780999
+      ],
+      "distanceMetres": 7.125,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 576266227,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 1104590473,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 5527494859,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 4641219028,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 5102780999,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-577693575-5537488384",
+      "type": "D",
+      "wayIds": [
+        577693575,
+        860374864
+      ],
+      "nodeIds": [
+        5537488384,
+        8018700429,
+        8018700431
+      ],
+      "distanceMetres": 3.32,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 577693575,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 860374864,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 5537488384,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 8018700429,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 8018700431,
+          "kind": "node",
+          "tags": {
+            "highway": "crossing"
+          }
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-577693575-5537488387",
+      "type": "D",
+      "wayIds": [
+        577693575,
+        854301310
+      ],
+      "nodeIds": [
+        5537488387,
+        7966999063,
+        7966999064
+      ],
+      "distanceMetres": 0.856,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 577693575,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 854301310,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 5537488387,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7966999063,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7966999064,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-577693594-5537488444",
+      "type": "D",
+      "wayIds": [
+        577693594,
+        589004927
+      ],
+      "nodeIds": [
+        5537488444,
+        5624667033,
+        5624667034
+      ],
+      "distanceMetres": 1.437,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 577693594,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 589004927,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 5537488444,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 5624667033,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 5624667034,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-577759107-5537917659",
+      "type": "D",
+      "wayIds": [
+        577759107,
+        854288567
+      ],
+      "nodeIds": [
+        5537917659,
+        4641219303,
+        7966907614
+      ],
+      "distanceMetres": 4.951,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 577759107,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 854288567,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 5537917659,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 4641219303,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7966907614,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-577759109-5101448648",
+      "type": "D",
+      "wayIds": [
+        577759109,
+        846912500
+      ],
+      "nodeIds": [
+        5101448648,
+        7902798233,
+        7902798232
+      ],
+      "distanceMetres": 4.182,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 577759109,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 846912500,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 5101448648,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7902798233,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7902798232,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-577759109-5537917661",
+      "type": "D",
+      "wayIds": [
+        577759109,
+        854288567
+      ],
+      "nodeIds": [
+        5537917661,
+        7966907595,
+        5647912225
+      ],
+      "distanceMetres": 1.203,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 577759109,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 854288567,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 5537917661,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7966907595,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 5647912225,
+          "kind": "node",
+          "tags": {
+            "highway": "crossing"
+          }
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-577759118-5537917700",
+      "type": "D",
+      "wayIds": [
+        577759118,
+        576243976
+      ],
+      "nodeIds": [
+        5537917700,
+        5102781013,
+        5537917683
+      ],
+      "distanceMetres": 5.153,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 577759118,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 576243976,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 5537917700,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 5102781013,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 5537917683,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-577759121-5537917707",
+      "type": "D",
+      "wayIds": [
+        577759121,
+        874186395
+      ],
+      "nodeIds": [
+        5537917707,
+        8961975511,
+        8138536723
+      ],
+      "distanceMetres": 6.248,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 577759121,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 874186395,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 5537917707,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 8961975511,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 8138536723,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-578054692-5539961451",
+      "type": "D",
+      "wayIds": [
+        578054692,
+        854300199
+      ],
+      "nodeIds": [
+        5539961451,
+        7966948684,
+        7966994785
+      ],
+      "distanceMetres": 0.415,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 578054692,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 854300199,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 5539961451,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7966948684,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7966994785,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-579610098-5550570932",
+      "type": "D",
+      "wayIds": [
+        579610098,
+        854298362
+      ],
+      "nodeIds": [
+        5550570932,
+        7966972297,
+        7966972298
+      ],
+      "distanceMetres": 1.698,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 579610098,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 854298362,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 5550570932,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7966972297,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7966972298,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-579610098-5550570933",
+      "type": "D",
+      "wayIds": [
+        579610098,
+        579610100
+      ],
+      "nodeIds": [
+        5550570933,
+        5550570934,
+        5550570935
+      ],
+      "distanceMetres": 6.694,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 579610098,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 579610100,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 5550570933,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 5550570934,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 5550570935,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-579610100-5550570934",
+      "type": "D",
+      "wayIds": [
+        579610100,
+        579610098
+      ],
+      "nodeIds": [
+        5550570934,
+        7966972298,
+        5550570933
+      ],
+      "distanceMetres": 6.694,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 579610100,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 579610098,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 5550570934,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7966972298,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 5550570933,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-587101552-5100252697",
+      "type": "D",
+      "wayIds": [
+        587101552,
+        860378813
+      ],
+      "nodeIds": [
+        5100252697,
+        8018738387,
+        8018738388
+      ],
+      "distanceMetres": 2.649,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 587101552,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 860378813,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 5100252697,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 8018738387,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 8018738388,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-589010601-5624709472",
+      "type": "D",
+      "wayIds": [
+        589010601,
+        854292654
+      ],
+      "nodeIds": [
+        5624709472,
+        7966908247,
+        7966908253
+      ],
+      "distanceMetres": 0.859,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 589010601,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 854292654,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 5624709472,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7966908247,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7966908253,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-842092180-7856163902",
+      "type": "D",
+      "wayIds": [
+        842092180,
+        842092182
+      ],
+      "nodeIds": [
+        7856163902,
+        7856163909,
+        7856163906
+      ],
+      "distanceMetres": 6.302,
+      "reason": "근접 구간에 차도가 기록돼 있습니다. 연결된 횡단 시설과 진입 조건은 확인되지 않았습니다.",
+      "records": [
+        {
+          "id": 842092180,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 842092182,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 7856163902,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7856163909,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7856163906,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [
+        {
+          "id": 37399161,
+          "reason": "carriageway",
+          "tags": {
+            "highway": "tertiary"
+          }
+        }
+      ],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-842092186-7856163897",
+      "type": "D",
+      "wayIds": [
+        842092186,
+        842092185
+      ],
+      "nodeIds": [
+        7856163897,
+        7856163912,
+        7856163892
+      ],
+      "distanceMetres": 1.65,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 842092186,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 842092185,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 7856163897,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7856163912,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7856163892,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-854290044-4641219031",
+      "type": "D",
+      "wayIds": [
+        854290044,
+        854290043
+      ],
+      "nodeIds": [
+        4641219031,
+        7966916995,
+        7966899583
+      ],
+      "distanceMetres": 1.649,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 854290044,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 854290043,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 4641219031,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7966916995,
+          "kind": "node",
+          "tags": {
+            "highway": "crossing"
+          }
+        },
+        {
+          "id": 7966899583,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-854291419-7966922418",
+      "type": "D",
+      "wayIds": [
+        854291419,
+        854297667
+      ],
+      "nodeIds": [
+        7966922418,
+        7966949121,
+        7966949122
+      ],
+      "distanceMetres": 1.311,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 854291419,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 854297667,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 7966922418,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7966949121,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7966949122,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-854292652-7966908220",
+      "type": "D",
+      "wayIds": [
+        854292652,
+        854297667
+      ],
+      "nodeIds": [
+        7966908220,
+        7966949128,
+        7966949121
+      ],
+      "distanceMetres": 2.829,
+      "reason": "근접 구간에 차도가 기록돼 있습니다. 연결된 횡단 시설과 진입 조건은 확인되지 않았습니다.",
+      "records": [
+        {
+          "id": 854292652,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 854297667,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 7966908220,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7966949128,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7966949121,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [
+        {
+          "id": 522490562,
+          "reason": "carriageway",
+          "tags": {
+            "highway": "service"
+          }
+        }
+      ],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-854292654-7966908236",
+      "type": "D",
+      "wayIds": [
+        854292654,
+        854292652
+      ],
+      "nodeIds": [
+        7966908236,
+        7966908224,
+        7966908225
+      ],
+      "distanceMetres": 3.171,
+      "reason": "근접 구간에 차도가 기록돼 있습니다. 연결된 횡단 시설과 진입 조건은 확인되지 않았습니다.",
+      "records": [
+        {
+          "id": 854292654,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 854292652,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 7966908236,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7966908224,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7966908225,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [
+        {
+          "id": 522876080,
+          "reason": "carriageway",
+          "tags": {
+            "highway": "service"
+          }
+        }
+      ],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-854299496-7966967862",
+      "type": "D",
+      "wayIds": [
+        854299496,
+        854300198
+      ],
+      "nodeIds": [
+        7966967862,
+        7966948678,
+        7966948680
+      ],
+      "distanceMetres": 1.452,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 854299496,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 854300198,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 7966967862,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7966948678,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7966948680,
+          "kind": "node",
+          "tags": {
+            "highway": "crossing"
+          }
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-854299500-7966989285",
+      "type": "D",
+      "wayIds": [
+        854299500,
+        854299501
+      ],
+      "nodeIds": [
+        7966989285,
+        7966989287,
+        7966948679
+      ],
+      "distanceMetres": 3.099,
+      "reason": "근접 구간에 차도가 기록돼 있습니다. 연결된 횡단 시설과 진입 조건은 확인되지 않았습니다.",
+      "records": [
+        {
+          "id": 854299500,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 854299501,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 7966989285,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7966989287,
+          "kind": "node",
+          "tags": {
+            "highway": "crossing"
+          }
+        },
+        {
+          "id": 7966948679,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [
+        {
+          "id": 524335911,
+          "reason": "carriageway",
+          "tags": {
+            "highway": "service"
+          }
+        }
+      ],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-854301307-7966999052",
+      "type": "D",
+      "wayIds": [
+        854301307,
+        846907054
+      ],
+      "nodeIds": [
+        7966999052,
+        7902728357,
+        7902728354
+      ],
+      "distanceMetres": 6.138,
+      "reason": "근접 구간에 차도가 기록돼 있습니다. 연결된 횡단 시설과 진입 조건은 확인되지 않았습니다.",
+      "records": [
+        {
+          "id": 854301307,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 846907054,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 7966999052,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7902728357,
+          "kind": "node",
+          "tags": {
+            "highway": "crossing"
+          }
+        },
+        {
+          "id": 7902728354,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [
+        {
+          "id": 1299457885,
+          "reason": "carriageway",
+          "tags": {
+            "highway": "residential"
+          }
+        }
+      ],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-860374971-8018625177",
+      "type": "D",
+      "wayIds": [
+        860374971,
+        854298365
+      ],
+      "nodeIds": [
+        8018625177,
+        7966972309,
+        7966972310
+      ],
+      "distanceMetres": 2.053,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 860374971,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 854298365,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 8018625177,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7966972309,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7966972310,
+          "kind": "node",
+          "tags": {
+            "highway": "crossing"
+          }
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-874186396-5537917713",
+      "type": "D",
+      "wayIds": [
+        874186396,
+        874186395
+      ],
+      "nodeIds": [
+        5537917713,
+        8138536717,
+        8138536720
+      ],
+      "distanceMetres": 1.925,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 874186396,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 874186395,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 5537917713,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 8138536717,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 8138536720,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-874186399-5539961443",
+      "type": "D",
+      "wayIds": [
+        874186399,
+        874186395
+      ],
+      "nodeIds": [
+        5539961443,
+        8138536725,
+        8138536721
+      ],
+      "distanceMetres": 4.974,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 874186399,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 874186395,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 5539961443,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 8138536725,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 8138536721,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-1104590473-4641219028",
+      "type": "D",
+      "wayIds": [
+        1104590473,
+        576266227
+      ],
+      "nodeIds": [
+        4641219028,
+        5527494858,
+        5527494859
+      ],
+      "distanceMetres": 7.125,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 1104590473,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 576266227,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 4641219028,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 5527494858,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 5527494859,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-1104590475-10107999960",
+      "type": "D",
+      "wayIds": [
+        1104590475,
+        846902581
+      ],
+      "nodeIds": [
+        10107999960,
+        7902709807,
+        7902709808
+      ],
+      "distanceMetres": 3.825,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 1104590475,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 846902581,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 10107999960,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7902709807,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 7902709808,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-1147342805-10676085267",
+      "type": "B",
+      "wayIds": [
+        1147342805,
+        577693597
+      ],
+      "nodeIds": [
+        10676085267,
+        5537488455,
+        10676085269
+      ],
+      "distanceMetres": 3.885,
+      "reason": "끝 노드나 보도에 OSM 출입 제한 또는 물리 장벽이 기록돼 있습니다.",
+      "records": [
+        {
+          "id": 1147342805,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 577693597,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 10676085267,
+          "kind": "node",
+          "tags": {
+            "barrier": "gate"
+          }
+        },
+        {
+          "id": 5537488455,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 10676085269,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [
+        {
+          "id": 10676085267,
+          "kind": "node",
+          "tags": {
+            "barrier": "gate"
+          }
+        }
+      ],
+      "additionalOriginalWays": []
+    },
+    {
+      "id": "side-1147342809-10676085274",
+      "type": "D",
+      "wayIds": [
+        1147342809,
+        577759110
+      ],
+      "nodeIds": [
+        10676085274,
+        10676085275,
+        10107999917
+      ],
+      "distanceMetres": 2.803,
+      "reason": "가까운 보도는 확인되지만 연속된 보도, 출입구 또는 공유 노드 근거가 부족합니다.",
+      "records": [
+        {
+          "id": 1147342809,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 577759110,
+          "kind": "way",
+          "tags": {
+            "footway": "sidewalk",
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 10676085274,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 10676085275,
+          "kind": "node",
+          "tags": {}
+        },
+        {
+          "id": 10107999917,
+          "kind": "node",
+          "tags": {}
+        }
+      ],
+      "intersectingWays": [],
+      "restrictedObjects": [],
+      "additionalOriginalWays": []
+    }
+  ]
+}

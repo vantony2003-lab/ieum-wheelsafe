@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+body {
+  background: #f4f7fa;
+  color: #132639;
+  font-family: system-ui, "Malgun Gothic", sans-serif;
+}
+
+@layer components {
+  .endpoint-label {
+    @apply rounded-md bg-slate-200/75 px-2 py-1 text-xs font-bold text-slate-700;
+  }
+
+  .map-surface {
+    background: #e8f1eb;
+  }
+
+  .map-label {
+    font-size: 16px;
+    font-weight: 750;
+    text-anchor: middle;
+  }
+
+  .hazard-marker {
+    @apply absolute grid size-8 -translate-x-1/2 -translate-y-1/2 cursor-pointer place-items-center rounded-full sm:size-11;
+  }
+
+  .hazard-marker span {
+    @apply grid size-5 place-items-center rounded-full border-2 border-white bg-[#b51631] text-xs leading-none font-black text-white shadow-sm sm:size-7 sm:text-base;
+  }
+
+  .hazard-marker:hover span,
+  .hazard-marker[aria-pressed="true"] span {
+    @apply bg-rose-950 ring-2 ring-rose-800;
+  }
+
+  .route-card {
+    @apply min-w-0 cursor-pointer rounded-xl border border-slate-300 bg-white p-3.5 text-left shadow-sm hover:border-slate-500 sm:p-4;
+  }
+
+  .route-card:disabled {
+    @apply cursor-not-allowed border-dashed border-slate-300 bg-slate-50;
+  }
+
+  .scenario-button {
+    @apply min-h-10 cursor-pointer rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm font-bold text-slate-800 hover:bg-slate-100;
+  }
+
+  .scenario-trigger {
+    @apply border-amber-300 bg-amber-100 text-amber-950 hover:bg-amber-200;
+  }
+
+  .scenario-button:disabled {
+    @apply cursor-not-allowed border-slate-200 bg-slate-100 text-slate-500;
+  }
+
+  .metric {
+    @apply flex flex-col gap-0.5 border-l border-slate-300 pl-2.5 text-xs font-medium text-slate-700 sm:pl-3;
+  }
+
+  .metric strong {
+    @apply text-lg font-extrabold text-slate-900 sm:text-xl;
+  }
+
+  .metric small {
+    @apply text-xs font-medium text-slate-600;
+  }
+
+  .hazard-chip {
+    @apply min-h-9 cursor-pointer rounded-full bg-rose-50 px-3 py-1.5 text-xs font-bold text-rose-900 hover:bg-rose-100;
+  }
+
+  .hazard-chip[aria-pressed="true"] {
+    @apply bg-rose-900 text-white hover:bg-rose-900;
+  }
+
+  :is(.hazard-marker, .route-card, .hazard-chip, .scenario-button):focus-visible {
+    @apply outline-2 outline-offset-2 outline-slate-900;
+  }
+}

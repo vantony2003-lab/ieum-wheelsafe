@@ -1,0 +1,293 @@
+{
+  "gradeCrossings": [
+    {
+      "point": {
+        "lat": 35.89185541010903,
+        "lng": 128.61030208900763
+      },
+      "wayIds": [
+        524335916,
+        524335914
+      ],
+      "nodeIds": [
+        5102781090,
+        8018704516,
+        5527438738,
+        5527438735
+      ],
+      "tags": [
+        {
+          "id": 524335916,
+          "tags": {
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 524335914,
+          "tags": {
+            "highway": "service",
+            "layer": "-1",
+            "tunnel": "yes"
+          }
+        }
+      ]
+    },
+    {
+      "point": {
+        "lat": 35.89204191638416,
+        "lng": 128.61031067254962
+      },
+      "wayIds": [
+        524335917,
+        524335914
+      ],
+      "nodeIds": [
+        5102781089,
+        8018704524,
+        5527438738,
+        5527438735
+      ],
+      "tags": [
+        {
+          "id": 524335917,
+          "tags": {
+            "highway": "footway"
+          }
+        },
+        {
+          "id": 524335914,
+          "tags": {
+            "highway": "service",
+            "layer": "-1",
+            "tunnel": "yes"
+          }
+        }
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-25T12:42:49.112Z",
+  "source": "https://api.openstreetmap.org/api/0.6/map?bbox=128.602,35.882,128.624,35.901",
+  "wayContacts": [
+    {
+      "id": 35971628,
+      "nodes": [
+        10207741766,
+        12609216015,
+        12609216020
+      ],
+      "tags": {
+        "highway": "residential"
+      }
+    },
+    {
+      "id": 35971629,
+      "nodes": [
+        12609216485,
+        12609216053
+      ],
+      "tags": {
+        "highway": "residential"
+      }
+    },
+    {
+      "id": 35971630,
+      "nodes": [
+        12609216003,
+        12609216066
+      ],
+      "tags": {
+        "highway": "residential"
+      }
+    },
+    {
+      "id": 37399129,
+      "nodes": [
+        12700763589,
+        12650185247
+      ],
+      "tags": {
+        "highway": "secondary"
+      }
+    },
+    {
+      "id": 393777972,
+      "nodes": [
+        12639899111,
+        12609216055
+      ],
+      "tags": {
+        "highway": "secondary"
+      }
+    },
+    {
+      "id": 468713276,
+      "nodes": [
+        5578497810
+      ],
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "id": 468713287,
+      "nodes": [
+        7966949118
+      ],
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "id": 522490562,
+      "nodes": [
+        5608591572
+      ],
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "id": 522490570,
+      "nodes": [
+        5624667035
+      ],
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "id": 579612846,
+      "nodes": [
+        5578497809
+      ],
+      "tags": {
+        "highway": "secondary",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "id": 579612849,
+      "nodes": [
+        4655013510
+      ],
+      "tags": {
+        "highway": "residential"
+      }
+    },
+    {
+      "id": 579612850,
+      "nodes": [
+        4655013510
+      ],
+      "tags": {
+        "highway": "secondary"
+      }
+    },
+    {
+      "id": 579612851,
+      "nodes": [
+        4655013510
+      ],
+      "tags": {
+        "highway": "secondary"
+      }
+    },
+    {
+      "id": 579612842,
+      "nodes": [
+        5586130588
+      ],
+      "tags": {
+        "highway": "secondary",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "id": 578054694,
+      "nodes": [
+        7966899580
+      ],
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "id": 579624592,
+      "nodes": [
+        10107999936
+      ],
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "id": 579624594,
+      "nodes": [
+        12650185244
+      ],
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "id": 584386583,
+      "nodes": [
+        12647406782,
+        12647406783,
+        12647406780,
+        12647406779
+      ],
+      "tags": {
+        "highway": "secondary",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "id": 736668770,
+      "nodes": [
+        12647406773
+      ],
+      "tags": {
+        "highway": "residential"
+      }
+    },
+    {
+      "id": 1361902854,
+      "nodes": [
+        12609216362
+      ],
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "id": 1365313464,
+      "nodes": [
+        12638640131
+      ],
+      "tags": {
+        "highway": "secondary"
+      }
+    },
+    {
+      "id": 1365313463,
+      "nodes": [
+        12638640134
+      ],
+      "tags": {
+        "highway": "residential"
+      }
+    },
+    {
+      "id": 1365523062,
+      "nodes": [
+        12645351322,
+        12647406781,
+        12647406785
+      ],
+      "tags": {
+        "highway": "secondary"
+      }
+    }
+  ]
+}

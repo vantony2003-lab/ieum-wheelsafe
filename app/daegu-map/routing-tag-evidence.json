@@ -1,0 +1,958 @@
+{
+  "checkedAt": "2026-11-25T12:42:49.112Z",
+  "source": "https://api.openstreetmap.org/api/0.6/map?bbox=128.602,35.882,128.624,35.901",
+  "ways": {
+    "522490560": {
+      "footway": "sidewalk"
+    },
+    "522490578": {
+      "footway": "sidewalk"
+    },
+    "522789525": {
+      "footway": "sidewalk"
+    },
+    "522789528": {
+      "footway": "sidewalk"
+    },
+    "522789529": {
+      "footway": "sidewalk"
+    },
+    "522795776": {
+      "crossing": "marked",
+      "crossing:markings": "zebra",
+      "footway": "crossing"
+    },
+    "524025615": {
+      "footway": "sidewalk"
+    },
+    "524161865": {
+      "footway": "sidewalk"
+    },
+    "524161869": {
+      "footway": "sidewalk"
+    },
+    "524161870": {
+      "footway": "sidewalk"
+    },
+    "524166584": {
+      "footway": "sidewalk"
+    },
+    "524172312": {
+      "footway": "sidewalk"
+    },
+    "524172314": {
+      "footway": "sidewalk"
+    },
+    "524173472": {
+      "footway": "sidewalk"
+    },
+    "524173473": {
+      "footway": "sidewalk"
+    },
+    "524173474": {
+      "footway": "sidewalk"
+    },
+    "524173475": {
+      "footway": "sidewalk"
+    },
+    "524173477": {
+      "footway": "sidewalk"
+    },
+    "524175584": {
+      "footway": "sidewalk"
+    },
+    "524175586": {
+      "footway": "sidewalk"
+    },
+    "524175588": {
+      "crossing": "marked",
+      "crossing:markings": "zebra",
+      "footway": "crossing"
+    },
+    "524175590": {
+      "crossing": "marked",
+      "crossing:markings": "zebra",
+      "footway": "crossing"
+    },
+    "524175592": {
+      "footway": "sidewalk"
+    },
+    "524335851": {
+      "footway": "sidewalk"
+    },
+    "524335852": {
+      "footway": "sidewalk"
+    },
+    "524335853": {
+      "footway": "sidewalk"
+    },
+    "524335854": {
+      "bridge": "yes",
+      "footway": "sidewalk",
+      "layer": "1"
+    },
+    "524335855": {
+      "footway": "sidewalk"
+    },
+    "524335856": {
+      "footway": "sidewalk"
+    },
+    "524335857": {
+      "footway": "sidewalk"
+    },
+    "524335858": {
+      "footway": "sidewalk"
+    },
+    "524335859": {
+      "footway": "sidewalk"
+    },
+    "524335863": {
+      "footway": "sidewalk"
+    },
+    "524335865": {
+      "footway": "sidewalk"
+    },
+    "524335879": {
+      "footway": "sidewalk"
+    },
+    "524335880": {
+      "footway": "sidewalk"
+    },
+    "524335884": {
+      "footway": "sidewalk"
+    },
+    "524335888": {
+      "footway": "sidewalk"
+    },
+    "524335897": {
+      "footway": "sidewalk"
+    },
+    "524335898": {
+      "footway": "sidewalk"
+    },
+    "524335899": {
+      "footway": "sidewalk"
+    },
+    "524335910": {
+      "footway": "sidewalk"
+    },
+    "524335916": {
+      "footway": "sidewalk"
+    },
+    "524335917": {
+      "footway": "sidewalk"
+    },
+    "524335918": {
+      "footway": "sidewalk"
+    },
+    "524335919": {
+      "footway": "sidewalk"
+    },
+    "524335920": {
+      "footway": "sidewalk"
+    },
+    "524800914": {
+      "footway": "sidewalk"
+    },
+    "526418990": {
+      "footway": "sidewalk"
+    },
+    "527002423": {
+      "footway": "sidewalk"
+    },
+    "527037438": {
+      "footway": "sidewalk"
+    },
+    "527256338": {
+      "footway": "sidewalk"
+    },
+    "544001630": {
+      "footway": "sidewalk"
+    },
+    "544001632": {
+      "footway": "sidewalk"
+    },
+    "544001634": {
+      "footway": "sidewalk"
+    },
+    "576243976": {
+      "footway": "sidewalk"
+    },
+    "576243978": {
+      "footway": "sidewalk"
+    },
+    "576243982": {
+      "footway": "sidewalk"
+    },
+    "576254832": {
+      "footway": "sidewalk"
+    },
+    "576254859": {
+      "footway": "sidewalk"
+    },
+    "576254861": {
+      "footway": "sidewalk"
+    },
+    "576254863": {
+      "crossing": "marked",
+      "crossing:markings": "zebra",
+      "footway": "crossing"
+    },
+    "576266223": {
+      "footway": "sidewalk"
+    },
+    "576266227": {
+      "footway": "sidewalk"
+    },
+    "576271091": {
+      "footway": "sidewalk"
+    },
+    "576271093": {
+      "footway": "sidewalk"
+    },
+    "576271095": {
+      "footway": "sidewalk"
+    },
+    "576358721": {
+      "footway": "sidewalk"
+    },
+    "576358727": {
+      "footway": "sidewalk"
+    },
+    "577693575": {
+      "footway": "sidewalk"
+    },
+    "577693578": {
+      "footway": "sidewalk"
+    },
+    "577693579": {
+      "crossing": "marked",
+      "crossing:markings": "zebra",
+      "footway": "crossing"
+    },
+    "577693580": {
+      "footway": "sidewalk"
+    },
+    "577693594": {
+      "footway": "sidewalk"
+    },
+    "577693597": {
+      "footway": "sidewalk"
+    },
+    "577759106": {
+      "footway": "sidewalk"
+    },
+    "577759107": {
+      "footway": "sidewalk"
+    },
+    "577759109": {
+      "footway": "sidewalk"
+    },
+    "577759110": {
+      "footway": "sidewalk"
+    },
+    "577759118": {
+      "footway": "sidewalk"
+    },
+    "577759121": {
+      "footway": "sidewalk"
+    },
+    "578054689": {
+      "footway": "sidewalk"
+    },
+    "578054690": {
+      "layer": "-1"
+    },
+    "578054691": {
+      "footway": "sidewalk"
+    },
+    "578054692": {
+      "footway": "sidewalk"
+    },
+    "578054703": {
+      "footway": "sidewalk"
+    },
+    "579610098": {
+      "footway": "sidewalk"
+    },
+    "579610100": {
+      "footway": "sidewalk"
+    },
+    "583250123": {
+      "footway": "sidewalk"
+    },
+    "584383783": {
+      "footway": "sidewalk"
+    },
+    "587101552": {
+      "footway": "sidewalk"
+    },
+    "587101558": {
+      "footway": "sidewalk"
+    },
+    "589004927": {
+      "footway": "sidewalk"
+    },
+    "589004930": {
+      "crossing": "marked",
+      "crossing:markings": "zebra",
+      "footway": "crossing"
+    },
+    "589004932": {
+      "footway": "sidewalk"
+    },
+    "589010601": {
+      "footway": "sidewalk"
+    },
+    "590206197": {
+      "footway": "sidewalk"
+    },
+    "590206208": {
+      "footway": "sidewalk"
+    },
+    "590206209": {
+      "footway": "sidewalk"
+    },
+    "590206210": {
+      "footway": "sidewalk"
+    },
+    "590206211": {
+      "footway": "sidewalk"
+    },
+    "590206212": {
+      "footway": "sidewalk"
+    },
+    "590206213": {
+      "footway": "sidewalk"
+    },
+    "590206214": {
+      "footway": "sidewalk"
+    },
+    "590206215": {
+      "footway": "sidewalk"
+    },
+    "590206216": {
+      "footway": "sidewalk"
+    },
+    "590206217": {
+      "footway": "sidewalk"
+    },
+    "590206218": {
+      "footway": "sidewalk"
+    },
+    "591631822": {
+      "footway": "sidewalk"
+    },
+    "591631823": {
+      "footway": "sidewalk"
+    },
+    "591631824": {
+      "footway": "sidewalk"
+    },
+    "595159247": {
+      "footway": "sidewalk"
+    },
+    "595159248": {
+      "footway": "sidewalk"
+    },
+    "671973213": {
+      "footway": "sidewalk"
+    },
+    "842052891": {
+      "footway": "sidewalk"
+    },
+    "842092174": {
+      "footway": "sidewalk"
+    },
+    "842092175": {
+      "footway": "sidewalk"
+    },
+    "842092180": {
+      "footway": "sidewalk"
+    },
+    "842092182": {
+      "footway": "sidewalk"
+    },
+    "842092183": {
+      "footway": "sidewalk"
+    },
+    "842092184": {
+      "footway": "sidewalk"
+    },
+    "842092185": {
+      "footway": "sidewalk"
+    },
+    "842092186": {
+      "footway": "sidewalk"
+    },
+    "842092187": {
+      "footway": "sidewalk"
+    },
+    "842092188": {
+      "footway": "sidewalk"
+    },
+    "842095048": {
+      "footway": "sidewalk"
+    },
+    "842095049": {
+      "footway": "sidewalk"
+    },
+    "845405469": {
+      "footway": "sidewalk"
+    },
+    "845405470": {
+      "bridge": "yes",
+      "footway": "sidewalk",
+      "layer": "1"
+    },
+    "846902581": {
+      "footway": "sidewalk"
+    },
+    "846904751": {
+      "footway": "sidewalk"
+    },
+    "846904752": {
+      "footway": "sidewalk"
+    },
+    "846904753": {
+      "footway": "sidewalk"
+    },
+    "846904754": {
+      "footway": "sidewalk"
+    },
+    "846904755": {
+      "footway": "sidewalk"
+    },
+    "846904756": {
+      "footway": "sidewalk"
+    },
+    "846904757": {
+      "footway": "sidewalk"
+    },
+    "846904758": {
+      "footway": "sidewalk"
+    },
+    "846904759": {
+      "footway": "sidewalk"
+    },
+    "846904760": {
+      "footway": "sidewalk"
+    },
+    "846904761": {
+      "footway": "sidewalk",
+      "layer": "-1"
+    },
+    "846904762": {
+      "footway": "sidewalk"
+    },
+    "846905615": {
+      "footway": "sidewalk"
+    },
+    "846907054": {
+      "footway": "sidewalk"
+    },
+    "846912082": {
+      "footway": "sidewalk",
+      "layer": "-1"
+    },
+    "846912083": {
+      "footway": "sidewalk"
+    },
+    "846912084": {
+      "footway": "sidewalk"
+    },
+    "846912085": {
+      "footway": "sidewalk"
+    },
+    "846912086": {
+      "footway": "sidewalk"
+    },
+    "846912204": {
+      "footway": "sidewalk"
+    },
+    "846912388": {
+      "footway": "sidewalk"
+    },
+    "846912500": {
+      "footway": "sidewalk"
+    },
+    "846912650": {
+      "footway": "sidewalk",
+      "layer": "1"
+    },
+    "854288567": {
+      "footway": "sidewalk"
+    },
+    "854290040": {
+      "footway": "sidewalk"
+    },
+    "854290041": {
+      "footway": "sidewalk"
+    },
+    "854290042": {
+      "crossing": "marked",
+      "footway": "crossing"
+    },
+    "854290043": {
+      "footway": "sidewalk"
+    },
+    "854290044": {
+      "footway": "sidewalk"
+    },
+    "854290045": {
+      "footway": "sidewalk"
+    },
+    "854290046": {
+      "footway": "sidewalk"
+    },
+    "854291419": {
+      "footway": "sidewalk"
+    },
+    "854291420": {
+      "footway": "sidewalk",
+      "layer": "1"
+    },
+    "854292651": {
+      "footway": "sidewalk"
+    },
+    "854292652": {
+      "footway": "sidewalk"
+    },
+    "854292653": {
+      "footway": "sidewalk"
+    },
+    "854292654": {
+      "footway": "sidewalk"
+    },
+    "854297666": {
+      "crossing": "marked",
+      "footway": "crossing"
+    },
+    "854297667": {
+      "footway": "sidewalk"
+    },
+    "854297668": {
+      "footway": "sidewalk"
+    },
+    "854297669": {
+      "footway": "sidewalk"
+    },
+    "854298362": {
+      "footway": "sidewalk"
+    },
+    "854298363": {
+      "footway": "sidewalk"
+    },
+    "854298364": {
+      "footway": "sidewalk"
+    },
+    "854298365": {
+      "footway": "sidewalk"
+    },
+    "854298366": {
+      "footway": "sidewalk"
+    },
+    "854299496": {
+      "footway": "sidewalk"
+    },
+    "854299497": {
+      "footway": "sidewalk"
+    },
+    "854299498": {
+      "footway": "sidewalk"
+    },
+    "854299499": {
+      "footway": "sidewalk"
+    },
+    "854299500": {
+      "footway": "sidewalk"
+    },
+    "854299501": {
+      "footway": "sidewalk"
+    },
+    "854300196": {
+      "footway": "sidewalk"
+    },
+    "854300197": {
+      "footway": "sidewalk"
+    },
+    "854300198": {
+      "footway": "sidewalk"
+    },
+    "854300199": {
+      "footway": "sidewalk"
+    },
+    "854301307": {
+      "footway": "sidewalk"
+    },
+    "854301309": {
+      "footway": "sidewalk"
+    },
+    "854301310": {
+      "footway": "sidewalk"
+    },
+    "854310234": {
+      "footway": "sidewalk"
+    },
+    "854310235": {
+      "footway": "sidewalk"
+    },
+    "854310236": {
+      "footway": "sidewalk"
+    },
+    "860374864": {
+      "footway": "sidewalk"
+    },
+    "860374971": {
+      "footway": "sidewalk"
+    },
+    "860378302": {
+      "footway": "sidewalk"
+    },
+    "860378303": {
+      "footway": "sidewalk"
+    },
+    "860378304": {
+      "footway": "sidewalk"
+    },
+    "860378305": {
+      "footway": "sidewalk"
+    },
+    "860378813": {
+      "footway": "sidewalk"
+    },
+    "860378814": {
+      "footway": "sidewalk"
+    },
+    "860378815": {
+      "footway": "sidewalk"
+    },
+    "860378816": {
+      "footway": "sidewalk"
+    },
+    "860378817": {
+      "footway": "sidewalk"
+    },
+    "860378818": {
+      "footway": "sidewalk"
+    },
+    "860378819": {
+      "footway": "sidewalk"
+    },
+    "860379482": {
+      "footway": "sidewalk"
+    },
+    "860379483": {
+      "footway": "sidewalk"
+    },
+    "860379484": {
+      "footway": "sidewalk"
+    },
+    "860379485": {
+      "footway": "sidewalk"
+    },
+    "860379505": {
+      "footway": "sidewalk"
+    },
+    "874186395": {
+      "footway": "sidewalk"
+    },
+    "874186396": {
+      "footway": "sidewalk"
+    },
+    "874186397": {
+      "footway": "sidewalk"
+    },
+    "874186398": {
+      "footway": "sidewalk"
+    },
+    "874186399": {
+      "footway": "sidewalk"
+    },
+    "874186400": {
+      "footway": "sidewalk"
+    },
+    "874186401": {
+      "footway": "sidewalk"
+    },
+    "885840112": {
+      "footway": "sidewalk"
+    },
+    "885840113": {
+      "footway": "sidewalk"
+    },
+    "885840114": {
+      "footway": "sidewalk"
+    },
+    "885840115": {
+      "footway": "sidewalk"
+    },
+    "885840116": {
+      "footway": "sidewalk"
+    },
+    "885840117": {
+      "footway": "sidewalk"
+    },
+    "886982936": {
+      "bridge": "yes",
+      "layer": "1"
+    },
+    "886982937": {
+      "bridge": "yes",
+      "layer": "1"
+    },
+    "886982938": {
+      "bridge": "yes",
+      "layer": "1"
+    },
+    "968667357": {
+      "footway": "sidewalk"
+    },
+    "968667358": {
+      "footway": "sidewalk"
+    },
+    "968667359": {
+      "footway": "sidewalk"
+    },
+    "1104590466": {
+      "footway": "sidewalk",
+      "layer": "1"
+    },
+    "1104590467": {
+      "footway": "sidewalk"
+    },
+    "1104590468": {
+      "crossing": "marked",
+      "footway": "crossing"
+    },
+    "1104590473": {
+      "footway": "sidewalk"
+    },
+    "1104590475": {
+      "footway": "sidewalk"
+    },
+    "1147342803": {
+      "footway": "sidewalk"
+    },
+    "1147342805": {
+      "footway": "sidewalk"
+    },
+    "1147342809": {
+      "footway": "sidewalk"
+    },
+    "1230786962": {
+      "oneway": "no"
+    },
+    "1299797924": {
+      "layer": "1"
+    },
+    "1361435358": {
+      "footway": "sidewalk"
+    },
+    "1361435359": {
+      "footway": "crossing"
+    },
+    "1361902777": {
+      "oneway": "yes"
+    },
+    "1361902785": {
+      "footway": "crossing"
+    },
+    "1361902786": {
+      "footway": "sidewalk"
+    },
+    "1361902787": {
+      "footway": "crossing"
+    },
+    "1361902788": {
+      "footway": "sidewalk"
+    },
+    "1361902789": {
+      "footway": "crossing"
+    },
+    "1361902790": {
+      "footway": "sidewalk"
+    },
+    "1361902791": {
+      "footway": "crossing"
+    },
+    "1361902792": {
+      "footway": "sidewalk"
+    },
+    "1361902793": {
+      "footway": "crossing"
+    },
+    "1361902794": {
+      "footway": "sidewalk"
+    },
+    "1361902795": {
+      "footway": "crossing"
+    },
+    "1361902796": {
+      "footway": "sidewalk"
+    },
+    "1361902798": {
+      "footway": "sidewalk"
+    },
+    "1361902799": {
+      "footway": "crossing"
+    },
+    "1361902800": {
+      "footway": "crossing"
+    },
+    "1361902801": {
+      "footway": "sidewalk"
+    },
+    "1361902802": {
+      "footway": "crossing"
+    },
+    "1361902803": {
+      "footway": "sidewalk"
+    },
+    "1361902804": {
+      "footway": "crossing"
+    },
+    "1361902805": {
+      "footway": "sidewalk"
+    },
+    "1361902806": {
+      "footway": "crossing"
+    },
+    "1361902808": {
+      "bridge": "yes",
+      "layer": "1"
+    },
+    "1364756862": {
+      "footway": "crossing"
+    },
+    "1364756863": {
+      "footway": "crossing"
+    },
+    "1364756864": {
+      "footway": "sidewalk"
+    },
+    "1364904070": {
+      "footway": "sidewalk"
+    },
+    "1364904071": {
+      "footway": "crossing"
+    },
+    "1365313511": {
+      "footway": "sidewalk"
+    },
+    "1365313555": {
+      "footway": "sidewalk"
+    },
+    "1365523061": {
+      "footway": "sidewalk"
+    },
+    "1365523063": {
+      "footway": "crossing"
+    },
+    "1365523064": {
+      "footway": "sidewalk"
+    },
+    "1365716160": {
+      "footway": "crossing"
+    },
+    "1365716161": {
+      "footway": "sidewalk"
+    },
+    "1365716162": {
+      "footway": "crossing"
+    },
+    "1365716163": {
+      "footway": "crossing"
+    },
+    "1365716164": {
+      "footway": "sidewalk"
+    },
+    "1365716165": {
+      "footway": "crossing"
+    },
+    "1365716166": {
+      "footway": "crossing"
+    },
+    "1365716260": {
+      "footway": "sidewalk"
+    },
+    "1366007748": {
+      "footway": "crossing"
+    },
+    "1366007749": {
+      "footway": "crossing"
+    },
+    "1366007775": {
+      "footway": "crossing"
+    },
+    "1366236268": {
+      "footway": "sidewalk"
+    },
+    "1367337073": {
+      "footway": "sidewalk"
+    },
+    "1371385933": {
+      "footway": "sidewalk"
+    },
+    "1371385934": {
+      "footway": "crossing"
+    },
+    "1371385995": {
+      "footway": "sidewalk"
+    }
+  },
+  "nodes": {
+    "4655013510": {
+      "crossing": "marked",
+      "crossing:markings": "zebra"
+    },
+    "5527438746": {
+      "crossing": "marked",
+      "crossing:markings": "zebra"
+    },
+    "5527438747": {
+      "crossing": "marked",
+      "crossing:markings": "zebra"
+    },
+    "5578497809": {
+      "crossing": "marked",
+      "crossing:markings": "zebra"
+    },
+    "5578497810": {
+      "crossing": "marked",
+      "crossing:markings": "zebra"
+    },
+    "5586130588": {
+      "crossing": "marked",
+      "crossing:markings": "zebra"
+    },
+    "5608591572": {
+      "crossing": "marked",
+      "crossing:markings": "zebra"
+    },
+    "5624667035": {
+      "crossing": "marked",
+      "crossing:markings": "zebra"
+    },
+    "7966899580": {
+      "crossing": "marked"
+    },
+    "7966949118": {
+      "crossing": "marked"
+    },
+    "10633320848": {
+      "locked": "yes"
+    },
+    "12603880542": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "yes"
+    },
+    "12609215957": {
+      "layer": "-1"
+    },
+    "12643417389": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "yes"
+    }
+  }
+}
